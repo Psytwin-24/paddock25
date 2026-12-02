@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research Method | paddock25</title>
 <meta name="description" content="How paddock25 builds comparable evidence, ages data, separates model estimates from verified facts, and labels confidence.">
-<meta name="theme-color" content="#0d0e0d">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="method">
@@ -22,10 +22,10 @@
       <a href="income-property.html">Income Property</a>
       <a href="research-method.html" aria-current="page">Research Method</a>
       <a href="founder-contact.html">Founder and Contact</a>
-      <a class="btn btn--primary btn--small nav-cta" href="index.html#updates">Get project updates</a>
+      <a class="btn btn--primary btn--small nav-cta" href="index.html#updates">Get updates</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn--primary btn--small" href="index.html#updates">Get project updates</a>
+      <a class="btn btn--primary btn--small" href="index.html#updates">Get updates</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
         <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
         <span>Menu</span>
@@ -39,12 +39,8 @@
   <section class="page-head">
     <div class="wrap">
       <p class="breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span>Research Method</p>
-      <div class="tag-row">
-        <span class="badge badge--draft">Plain language</span>
-        <span class="badge badge--sim">Simulated examples</span>
-      </div>
-      <h1>How the evidence is built.</h1>
-      <p class="lede" style="max-width:64ch;">Most investment pages show a number and a yield. This one shows where the number came from, how old it is, what the model guessed, and what a qualified person still has to confirm in person.</p>
+      <h1>How the numbers are built.</h1>
+      <p class="lede" style="max-width:64ch;">Every figure on this site comes from a comparable set, a cost line and an assumption. Here is how each one is treated, and what gets thrown out.</p>
     </div>
   </section>
 
@@ -61,13 +57,12 @@
       <div class="tabpanel" role="tabpanel" id="panel-comps" aria-labelledby="tab-comps" tabindex="0">
         <div class="split">
           <div>
-            <span class="eyebrow">01 Comparable sales</span>
-            <h2>A sale is evidence. An asking price is an opinion.</h2>
-            <p style="margin-top:1rem;">For each asset, the first step is a comparable set: transactions that are close in specification, condition, location and date. Each row is normalised for currency, sale date, auction premium and specification differences before it is used.</p>
-            <p>Rows are then grouped by strength. A registered auction result for the same specification is strong. A dealer asking price is weak, and it is kept in the table only so the gap between asking and achieved prices is visible.</p>
+            <h2>What counts as evidence.</h2>
+            <p style="margin-top:1rem;">For each asset we build a comparable set: transactions close in specification, condition, location and date, normalised for currency, premium and specification differences.</p>
+            <p>Registered auction results carry the most weight. Asking prices stay in the table only to show the gap between asking and achieved.</p>
             <div class="callout" style="margin-top:1.5rem;">
-              <span class="callout-title">What gets excluded</span>
-              Unsold lots, private sales without a verifiable price, and listings that are still live. They are recorded, but they cannot support a valuation on their own.
+              <span class="callout-title">Excluded</span>
+              Unsold lots, private sales without a verifiable price, and live listings. They are recorded, but they cannot support a valuation.
             </div>
           </div>
           <div class="table-wrap">
@@ -90,10 +85,9 @@
       <div class="tabpanel" role="tabpanel" id="panel-freshness" aria-labelledby="tab-freshness" tabindex="0" hidden>
         <div class="split">
           <div>
-            <span class="eyebrow">02 Data freshness</span>
-            <h2>Old evidence is discounted, not deleted.</h2>
-            <p style="margin-top:1rem;">A sale from three years ago still says something about a model, but less than a sale from last quarter. Each comparable carries a date, and the model applies a freshness discount as it ages.</p>
-            <p>The threshold is 90 days for full weight in the current build. Beyond that, the comp is kept in the table with a visible age and a reduced influence on the range. Anything older than 24 months is treated as background, not as a pricing input.</p>
+            <h2>Old prices count for less.</h2>
+            <p style="margin-top:1rem;">A sale from three years ago still says something. It says less than one from last quarter. Every comp carries a date, and the model discounts it as it ages.</p>
+            <p>Full weight inside 90 days. After that the comp stays visible with a lower weight. Past 24 months it is background.</p>
           </div>
           <div>
             <div class="stat-row" style="margin-top:0;">
@@ -112,16 +106,15 @@
             </div>
             <div class="card" style="margin-top:1.5rem;">
               <h3>Why it matters</h3>
-              <p style="margin-top:0.6rem;">A collector car market can move in a season. A guest rate can move with the season. Using undated evidence quietly turns an old price into a current claim, which is the most common way a valuation overstates itself.</p>
+              <p style="margin-top:0.6rem;">Markets move in seasons. An undated price quietly becomes a current claim, which is how valuations overstate themselves.</p>
             </div>
           </div>
         </div>
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-model" aria-labelledby="tab-model" tabindex="0" hidden>
-        <span class="eyebrow">03 Model estimates</span>
-        <h2>What the model does, and does not, know.</h2>
-        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">The model turns a comparable range into a price range, then applies costs and scenarios. It is a calculator with stated inputs, not a prediction engine.</p>
+        <h2>What the model knows.</h2>
+        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">It turns a comparable range into a price range, then applies costs and scenarios. A calculator with stated inputs, not a forecast.</p>
 
         <div class="grid grid--2" style="margin-top:1.75rem;">
           <div class="card">
@@ -151,9 +144,8 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-verify" aria-labelledby="tab-verify" tabindex="0" hidden>
-        <span class="eyebrow">04 Independent verification</span>
-        <h2>What a person has to confirm in the metal.</h2>
-        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">Documents and comparables can be checked remotely. Condition cannot. Before any offer, an independent specialist inspects the asset, and their findings are costed into the case.</p>
+        <h2>What a person has to check.</h2>
+        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">Documents can be checked remotely. Condition cannot. A specialist inspects before any offer, and the findings get costed.</p>
 
         <div class="table-wrap" style="margin-top:1.75rem;">
           <table>
@@ -175,9 +167,8 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-confidence" aria-labelledby="tab-confidence" tabindex="0" hidden>
-        <span class="eyebrow">05 Confidence labels</span>
-        <h2>Three labels, one meaning each.</h2>
-        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">Every assumption in the asset cases carries one of these labels. The label describes the input, not the investment outcome.</p>
+        <h2>Confidence labels.</h2>
+        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">Every assumption carries a label. The label describes the input, not the outcome.</p>
 
         <div class="grid grid--3" style="margin-top:1.75rem;">
           <article class="card">
@@ -211,7 +202,7 @@
   <section class="section section--tight">
     <div class="wrap">
       <div class="hero-actions">
-        <a class="btn btn--primary" href="index.html#updates">Get project updates <span class="btn__arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--primary" href="index.html#updates">Get updates <span class="btn__arrow" aria-hidden="true">→</span></a>
         <a class="btn btn--ghost" href="example-collector-car.html">See the method applied to a car</a>
       </div>
     </div>
@@ -224,7 +215,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="wordmark" href="index.html" aria-label="paddock25, home"><span>paddock</span><span class="mark-25">25</span></a>
-        <p>A proposed platform for fractional exposure to vetted collector cars, with income producing hospitality property in Europe as a second strategy. Currently pre launch.</p>
+        <p>Individual collector cars and small hospitality properties in Europe, opened to co-investors one deal at a time. Pre-launch.</p>
       </div>
       <div>
         <h4>Strategies</h4>
@@ -240,16 +231,16 @@
         <ul class="footer-links">
           <li><a href="research-method.html">Research Method</a></li>
           <li><a href="founder-contact.html">Founder and Contact</a></li>
-          <li><a href="index.html#updates">Get project updates</a></li>
+          <li><a href="index.html#updates">Get updates</a></li>
           <li><a href="founder-contact.html#briefing">Request a founder briefing</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-legal">
-      <p><strong>Not an offer.</strong> paddock25 is a proposed platform. This site is a working demonstration prepared for discussion. It is not an offer, invitation or solicitation to buy or sell any security, asset or interest, and it does not form the basis of any contract.</p>
-      <p><strong>Simulated data.</strong> All asset cases, figures, holdings and distributions shown are simulated and illustrative. They are not valuations, forecasts or records of actual performance. No asset is owned or offered, no partner or insurer is engaged, and no regulatory authorisation is claimed or implied.</p>
-      <p><strong>Jurisdictions.</strong> Italy is the working assumption for the first assets, with the first property in Monferrato, Piedmont. The issuing entity, asset locations and investor jurisdictions are unconfirmed and subject to legal and regulatory review.</p>
-      <p>Copyright <span data-current-year>2026</span> paddock25. Demonstration site. Figures illustrative.</p>
+      <p><strong>Not an offer.</strong> paddock25 is pre-launch. Nothing on this site is an offer, solicitation or recommendation to buy any security or asset, and nothing here forms a contract.</p>
+      <p><strong>Illustrative figures.</strong> The asset cases, costs, returns and exits shown are worked examples built from public data. They are not valuations or forecasts. No asset is owned or offered, and no regulatory authorisation is claimed.</p>
+      <p><strong>Jurisdictions.</strong> The first assets are expected in Italy. The issuing entity, investor eligibility and asset holding arrangements are unconfirmed and under legal review.</p>
+      <p>Copyright <span data-current-year>2026</span> paddock25.</p>
     </div>
   </div>
 </footer>
