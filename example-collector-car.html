@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example car case | paddock25</title>
+<meta name="description" content="An interactive, illustrative collector car case showing the cost stack, break-even exit and three exit scenarios for a Ferrari 328 GTS. Simulated figures.">
+<meta name="theme-color" content="#0d0e0d">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="car-case">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="index.html" aria-label="paddock25, home">
+      <span>paddock</span><span class="mark-25">25</span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="collector-cars.html" aria-current="page">Collector Cars</a>
+      <a href="income-property.html">Income Property</a>
+      <a href="research-method.html">Research Method</a>
+      <a href="founder-contact.html">Founder and Contact</a>
+      <a class="btn btn--primary btn--small nav-cta" href="index.html#updates">Get project updates</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn--primary btn--small" href="index.html#updates">Get project updates</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="collector-cars.html">Collector Cars</a><span aria-hidden="true">/</span>Example car case</p>
+      <div class="tag-row">
+        <span class="badge badge--sim">Simulated</span>
+        <span class="badge badge--sim">Illustrative figures</span>
+        <span class="badge badge--draft">No asset owned</span>
+      </div>
+      <h1>Case 01: a Ferrari 328 GTS.</h1>
+      <p class="lede" style="max-width:64ch;">A European left-hand-drive candidate from 1985 to 1989, worked through end to end: what it costs to buy, what it costs to keep, what it has to sell for to return capital, and what happens if it does not.</p>
+      <p class="note" style="margin-top:1rem;">This is not a listing. The car is not owned or offered by paddock25, and every figure is illustrative.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:2rem;">
+    <div class="wrap">
+      <div class="asset-layout">
+
+        <figure class="asset-figure">
+          <svg viewBox="24 86 512 246" role="img" aria-labelledby="caseCarTitle caseCarDesc">
+            <title id="caseCarTitle">Technical line drawing of a coupe in side profile with annotation callouts</title>
+            <desc id="caseCarDesc">A brass outline drawing of a low sports coupe, with three callout labels: original body panels, matching numbers, and documented history. The drawing is original to this page and does not show a specific vehicle.</desc>
+            <g fill="none" stroke="#c3a26c" stroke-width="1.3" opacity="0.92">
+              <path d="M58 216 L58 190 Q58 172 80 168 L146 158 Q170 130 206 120 Q240 110 300 110 Q356 110 388 128 Q414 142 436 160 L486 168 Q506 172 512 190 L514 216 Q514 224 506 224 L480 224 A34 34 0 0 0 412 224 L206 224 A34 34 0 0 0 138 224 L66 224 Q58 224 58 216 Z"/>
+              <path d="M212 152 L232 128 Q252 118 292 118 L316 118 L316 152 Z"/>
+              <path d="M334 118 L384 118 Q402 124 414 140 L422 152 L334 152 Z"/>
+              <path d="M316 118 L316 212"/>
+              <path d="M58 190 L146 180"/>
+              <path d="M436 160 L486 168"/>
+              <path d="M312 184 L336 184" stroke-width="2.2"/>
+              <circle cx="172" cy="224" r="30"/><circle cx="172" cy="224" r="13"/>
+              <circle cx="446" cy="224" r="30"/><circle cx="446" cy="224" r="13"/>
+              <path d="M172 194 L172 254 M142 224 L202 224" opacity="0.3"/>
+              <path d="M446 194 L446 254 M416 224 L476 224" opacity="0.3"/>
+            </g>
+            <g fill="#c3a26c" font-family="ui-monospace, Menlo, monospace" font-size="11" opacity="0.62">
+              <text x="30" y="318">SIDE ELEVATION / SIMULATED CASE</text>
+              <text x="530" y="318" text-anchor="end">NOT TO SCALE</text>
+            </g>
+            <g stroke="#c3a26c" stroke-width="1" opacity="0.3">
+              <path d="M30 262 L530 262"/>
+              <path d="M58 262 L58 270 M514 262 L514 270"/>
+            </g>
+          </svg>
+          <figcaption>Original line drawing made for this page. It is not a photograph, not a specific vehicle, and not evidence of condition, provenance or value.</figcaption>
+        </figure>
+
+        <div class="model-panel" id="car-model">
+          <div class="model-head">
+            <div>
+              <h2>Underwrite the car</h2>
+              <p class="note" style="margin-top:0.35rem;">Move a control. Every figure below recalculates.</p>
+            </div>
+            <span class="badge badge--sim">Simulated</span>
+          </div>
+
+          <div class="controls">
+            <div class="control">
+              <div class="control-top">
+                <label for="car-price">Acquisition ceiling</label>
+                <output id="out-car-price" for="car-price">€90,000</output>
+              </div>
+              <input id="car-price" type="range" min="60000" max="160000" step="5000" value="90000" aria-describedby="car-price-scale">
+              <div class="scale" id="car-price-scale"><span>€60,000</span><span>€160,000</span></div>
+            </div>
+
+            <div class="control">
+              <div class="control-top">
+                <label for="car-years">Holding period</label>
+                <output id="out-car-years" for="car-years">5 years</output>
+              </div>
+              <input id="car-years" type="range" min="1" max="7" step="1" value="5" aria-describedby="car-years-scale">
+              <div class="scale" id="car-years-scale"><span>1 year</span><span>7 years</span></div>
+            </div>
+
+            <div class="control">
+              <div class="control-top">
+                <label for="car-carry">Ownership cost per year</label>
+                <output id="out-car-carry" for="car-carry">€5,000 per year</output>
+              </div>
+              <input id="car-carry" type="range" min="2000" max="12000" step="250" value="5000" aria-describedby="car-carry-scale">
+              <div class="scale" id="car-carry-scale"><span>€2,000</span><span>€12,000</span></div>
+            </div>
+          </div>
+
+          <div class="metrics" role="group" aria-label="Cost summary, simulated">
+            <div class="metric">
+              <span class="metric-label">Car capital</span>
+              <span class="metric-value" id="car-acq">€102,000</span>
+              <span class="metric-sub">Acquisition, inspection, baseline service</span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Ownership cost</span>
+              <span class="metric-value" id="car-hold">€25,000</span>
+              <span class="metric-sub">Storage, insurance and maintenance</span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Break-even exit</span>
+              <span class="metric-value" id="car-break">€136,559</span>
+              <span class="metric-sub">After 7% sale costs</span>
+            </div>
+          </div>
+
+          <p class="note" style="margin-top:0.8rem;">Break-even needs <strong id="car-growth-needed">8.7% a year</strong> of gross value growth over the hold.</p>
+
+          <h3 style="font-size:1.02rem;margin-bottom:0.2rem;">Exit scenarios</h3>
+          <p class="note" style="margin-bottom:0.4rem;">Five-year hold. Downside assumes a 5% fall each year, flat assumes no change, upside assumes 8% growth each year. Sale costs are 7%.</p>
+
+          <div class="scenarios">
+            <div class="scenario scenario--down">
+              <h4>5% lower a year</h4>
+              <p class="scn-exit" id="car-down-exit">€69,640 exit</p>
+              <p class="scn-net is-neg" id="car-down-net">€62,235 loss</p>
+              <p class="scn-pct" id="car-down-pct">Return on capital -49.0% after 5 years.</p>
+            </div>
+            <div class="scenario scenario--base">
+              <h4>Flat market</h4>
+              <p class="scn-exit" id="car-base-exit">€90,000 exit</p>
+              <p class="scn-net is-neg" id="car-base-net">€43,300 loss</p>
+              <p class="scn-pct" id="car-base-pct">Return on capital -34.1% after 5 years.</p>
+            </div>
+            <div class="scenario scenario--up">
+              <h4>8% higher a year</h4>
+              <p class="scn-exit" id="car-up-exit">€132,240 exit</p>
+              <p class="scn-net is-neg" id="car-up-net">€4,017 loss</p>
+              <p class="scn-pct" id="car-up-pct">Return on capital -3.2% after 5 years.</p>
+            </div>
+          </div>
+
+          <div class="bars" aria-hidden="true">
+            <div class="bar-row">
+              <span>Lower</span>
+              <div class="bar-track"><span class="bar-fill bar-fill--neg" id="car-down-bar"></span></div>
+              <span class="bar-val" id="car-down-val">€62,235 loss</span>
+            </div>
+            <div class="bar-row">
+              <span>Flat</span>
+              <div class="bar-track"><span class="bar-fill bar-fill--neg" id="car-base-bar"></span></div>
+              <span class="bar-val" id="car-base-val">€43,300 loss</span>
+            </div>
+            <div class="bar-row">
+              <span>Higher</span>
+              <div class="bar-track"><span class="bar-fill bar-fill--neg" id="car-up-bar"></span></div>
+              <span class="bar-val" id="car-up-val">€4,017 loss</span>
+            </div>
+          </div>
+
+          <h3 style="font-size:1.02rem;margin:1.6rem 0 0.6rem;">Cost stack</h3>
+          <div class="breakdown">
+            <div><span>Acquisition ceiling</span><span id="fee-purchase">€90,000</span></div>
+            <div><span>Inspection, transport and transfer</span><span id="fee-premium">€5,000</span></div>
+            <div><span>Baseline service and contingency</span><span id="fee-ship">€7,000</span></div>
+            <div class="is-total"><span>Car capital</span><span id="fee-inspect">€102,000</span></div>
+            <div><span>Ownership cost</span><span id="fee-carry-total">€25,000 over 5 years</span></div>
+            <div class="is-total"><span>Total invested over the hold</span><span id="fee-acq-total">€127,000</span></div>
+            <div><span>Seller commission at exit</span><span id="fee-sale">7% of sale price, €6,300 on a flat exit</span></div>
+          </div>
+          <p class="note" style="margin-top:0.8rem;">Excludes repairs above the reserve, currency movement and any taxes. Those are shown as assumptions below, not hidden in a single line.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">01 Cash flow</span>
+          <h2>No income. Only outflows, then one exit.</h2>
+        </div>
+        <div class="section-head-copy">
+          <p class="lede">A collector car does not pay rent or a dividend. The only cash inflow in the base case is the sale, so the holding period is a cost, not a yield. In a flat market the car loses money by design, because ownership and sale costs are real.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Illustrative cash flow, base case, five year hold</caption>
+          <thead>
+            <tr><th scope="col">Period</th><th scope="col">Cash out</th><th scope="col">Cash in</th><th scope="col" class="num">Net</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Year 0, acquisition and baseline service</td><td>€102,000</td><td>None</td><td class="num">-102,000</td></tr>
+            <tr><td>Year 1, ownership</td><td>€5,000</td><td>None</td><td class="num">-5,000</td></tr>
+            <tr><td>Year 2, ownership</td><td>€5,000</td><td>None</td><td class="num">-5,000</td></tr>
+            <tr><td>Year 3, ownership</td><td>€5,000</td><td>None</td><td class="num">-5,000</td></tr>
+            <tr><td>Year 4, ownership</td><td>€5,000</td><td>None</td><td class="num">-5,000</td></tr>
+            <tr><td>Year 5, ownership</td><td>€5,000</td><td>None</td><td class="num">-5,000</td></tr>
+            <tr><td>Year 5, sale in a flat market</td><td>€6,300 sale costs</td><td>€90,000</td><td class="num">83,700</td></tr>
+            <tr><td><strong>Total</strong></td><td><strong>€127,000</strong></td><td><strong>€90,000</strong></td><td class="num"><strong>-43,300</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Illustrative. A positive result requires a gross exit above €136,559, which is about 8.7% growth a year over five years. A flat market loses €43,300 and 8% growth a year still loses €4,017.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">02 Holding period</span>
+          <h2>Time is a cost before it is a friend.</h2>
+          <p style="margin-top:1rem;">The model uses a five year hold because the car produces no operating income, so time only adds cost. Each extra year adds €5,000 of ownership cost and one more year of market exposure.</p>
+          <p>The controls let you test the opposite: a longer hold raises the break-even exit, while a shorter hold lowers it but narrows the pool of buyers and may force a sale into a quiet market.</p>
+          <div class="callout" style="margin-top:1.5rem;">
+            <span class="callout-title">What would change this</span>
+            A documented offer from a collector, a specialist dealer buy-back, or a car with an unusually deep buyer pool could shorten the hold. None of those exist for this example.
+          </div>
+        </div>
+        <div class="card">
+          <h3>Holding cost, per year</h3>
+          <dl class="kv" style="margin-top:1rem;">
+            <dt>Climate storage</dt><dd>€1,800</dd>
+            <dt>Insurance</dt><dd>€900</dd>
+            <dt>Maintenance reserve</dt><dd>€2,300</dd>
+            <dt>Total</dt><dd>€5,000</dd>
+          </dl>
+          <p class="note" style="margin-top:0.9rem;">Illustrative split. A specialist quote would replace these figures before any real case is presented.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">03 Market evidence</span>
+          <h2>European sales, not a single asking price.</h2>
+        </div>
+        <div class="section-head-copy">
+          <p class="lede">The comparable set below is the reason the acquisition ceiling is €90,000. It is small, and one high result is excluded because the car sits outside the target profile.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Ferrari 328 GTS, published European results, illustrative set</caption>
+          <thead>
+            <tr><th scope="col">Car</th><th scope="col">Sale</th><th scope="col">Year</th><th scope="col">Result</th><th scope="col" class="num">Published EUR</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1988 Ferrari 328 GTS</td><td>Broad Arrow, Villa d'Este</td><td>2026</td><td>Sold</td><td class="num">92,000</td></tr>
+            <tr><td>1989 Ferrari 328 GTS</td><td>RM Sotheby's, Villa Erba</td><td>2023</td><td>Sold</td><td class="num">92,000</td></tr>
+            <tr><td>1988 Ferrari 328 GTS</td><td>RM Sotheby's, Paris</td><td>2023</td><td>Sold</td><td class="num">109,250</td></tr>
+            <tr><td>1988 Ferrari 328 GTS</td><td>Artcurial, Automobile Legends</td><td>2026</td><td>Outlier, excluded</td><td class="num">178,800</td></tr>
+            <tr><td>1988 Ferrari 328 GTS</td><td>RM Sotheby's, Shift Online</td><td>2025</td><td>Unsold</td><td class="num">No result</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Illustrative set. Published prices are not condition adjusted. The Artcurial car has 3,790 km and sits outside the target profile, so it is excluded. The unsold lot is kept as a liquidity warning, not as a valuation input.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">04 Assumptions</span>
+          <h2>Every input has a confidence label.</h2>
+        </div>
+        <div class="section-head-copy">
+          <p class="lede">The labels match the research method page. High means an observable market input. Medium means an estimate with a sensible range. Low means a judgement that needs a quote or an inspection.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Simulated assumptions for case 01</caption>
+          <thead>
+            <tr><th scope="col">Assumption</th><th scope="col">Value</th><th scope="col">Confidence</th><th scope="col">What would verify it</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Buyer-paid acquisition ceiling</td><td>€90,000</td><td><span class="badge badge--medium">Medium</span></td><td>Vehicle quote and pre-purchase inspection</td></tr>
+            <tr><td>Inspection, transport and transfer</td><td>€5,000</td><td><span class="badge badge--medium">Medium</span></td><td>Two written quotes</td></tr>
+            <tr><td>Baseline service</td><td>€7,000</td><td><span class="badge badge--medium">Medium</span></td><td>Marque specialist inspection</td></tr>
+            <tr><td>Annual ownership cost</td><td>€5,000 per year</td><td><span class="badge badge--medium">Medium</span></td><td>Storage and insurance quotes</td></tr>
+            <tr><td>Sale costs</td><td>7% of exit</td><td><span class="badge badge--high">High</span></td><td>Auctioneer or dealer terms</td></tr>
+            <tr><td>Holding period</td><td>5 years</td><td><span class="badge badge--low">Low</span></td><td>Observed time to sell for the model</td></tr>
+            <tr><td>Exit in a flat market</td><td>€90,000</td><td><span class="badge badge--low">Low</span></td><td>Completed sales in the same quarter</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Confidence describes the input, not the outcome. A high confidence cost still produces an uncertain return.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">05 Liquidity and exit</span>
+          <h2>What has to be true to sell.</h2>
+          <ul class="check-list" style="margin-top:1.25rem;">
+            <li>A named sale channel with recent comparable results, not a general auction calendar.</li>
+            <li>A reserve set above the break-even exit, with a written rule for what happens if it is missed.</li>
+            <li>Current inspection, service records and title documents ready before the sale is announced.</li>
+            <li>A buyer pool deep enough that one withdrawal does not force a discount.</li>
+          </ul>
+          <div class="callout" style="margin-top:1.6rem;">
+            <span class="callout-title">Illiquidity warning</span>
+            A car can take months to sell and may not sell at all at the reserve. There is no exchange, no daily price and no secondary market in this build.
+          </div>
+        </div>
+
+        <figure class="ownership-figure" style="margin:0;">
+          <div class="own-diagram" role="img" aria-label="Illustrative three level diagram. Prospective investors would subscribe into a holding vehicle, shown with a dashed border, which would hold title to a single car. Every level is illustrative and no such structure exists.">
+            <div class="own-node">
+              <span class="own-kicker">Level 1</span>
+              <strong>Prospective investors</strong>
+              <em>Eligibility and jurisdiction not confirmed</em>
+            </div>
+            <div class="own-arrow"><span>Subscription, not live</span></div>
+            <div class="own-node own-node--mid">
+              <span class="own-kicker">Level 2, under review</span>
+              <strong>Holding vehicle</strong>
+              <em>Entity, domicile and investor rights to be determined</em>
+            </div>
+            <div class="own-arrow"><span>Title and custody, illustrative</span></div>
+            <div class="own-node own-node--asset">
+              <span class="own-kicker">Level 3</span>
+              <strong>Single car</strong>
+              <em>Title, storage and insurance to be confirmed</em>
+              <span class="own-flag">Illustrative only</span>
+            </div>
+          </div>
+          <figcaption>Discussion aid only. No vehicle is held, no entity exists, and no investor rights are created by this diagram.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="index.html#updates">Get project updates <span class="btn__arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="income-property.html">See the property strategy</a>
+      </div>
+      <p class="note" style="margin-top:1.2rem;">All figures on this page are simulated. Nothing here is an offer, a valuation or a forecast.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark" href="index.html" aria-label="paddock25, home"><span>paddock</span><span class="mark-25">25</span></a>
+        <p>A proposed platform for fractional exposure to vetted collector cars, with income producing hospitality property in Europe as a second strategy. Currently pre launch.</p>
+      </div>
+      <div>
+        <h4>Strategies</h4>
+        <ul class="footer-links">
+          <li><a href="collector-cars.html">Collector Cars</a></li>
+          <li><a href="example-collector-car.html">Example car case</a></li>
+          <li><a href="income-property.html">Income Property</a></li>
+          <li><a href="example-income-property.html">Example property case</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="research-method.html">Research Method</a></li>
+          <li><a href="founder-contact.html">Founder and Contact</a></li>
+          <li><a href="index.html#updates">Get project updates</a></li>
+          <li><a href="founder-contact.html#briefing">Request a founder briefing</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p><strong>Not an offer.</strong> paddock25 is a proposed platform. This site is a working demonstration prepared for discussion. It is not an offer, invitation or solicitation to buy or sell any security, asset or interest, and it does not form the basis of any contract.</p>
+      <p><strong>Simulated data.</strong> All asset cases, figures, holdings and distributions shown are simulated and illustrative. They are not valuations, forecasts or records of actual performance. No asset is owned or offered, no partner or insurer is engaged, and no regulatory authorisation is claimed or implied.</p>
+      <p><strong>Jurisdictions.</strong> Italy is the working assumption for the first assets, with the first property in Monferrato, Piedmont. The issuing entity, asset locations and investor jurisdictions are unconfirmed and subject to legal and regulatory review.</p>
+      <p>Copyright <span data-current-year>2026</span> paddock25. Demonstration site. Figures illustrative.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

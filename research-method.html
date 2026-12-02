@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Method | paddock25</title>
+<meta name="description" content="How paddock25 builds comparable evidence, ages data, separates model estimates from verified facts, and labels confidence.">
+<meta name="theme-color" content="#0d0e0d">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="method">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="index.html" aria-label="paddock25, home">
+      <span>paddock</span><span class="mark-25">25</span>
+    </a>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="collector-cars.html">Collector Cars</a>
+      <a href="income-property.html">Income Property</a>
+      <a href="research-method.html" aria-current="page">Research Method</a>
+      <a href="founder-contact.html">Founder and Contact</a>
+      <a class="btn btn--primary btn--small nav-cta" href="index.html#updates">Get project updates</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn--primary btn--small" href="index.html#updates">Get project updates</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span>Research Method</p>
+      <div class="tag-row">
+        <span class="badge badge--draft">Plain language</span>
+        <span class="badge badge--sim">Simulated examples</span>
+      </div>
+      <h1>How the evidence is built.</h1>
+      <p class="lede" style="max-width:64ch;">Most investment pages show a number and a yield. This one shows where the number came from, how old it is, what the model guessed, and what a qualified person still has to confirm in person.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="Research method sections">
+        <button class="tab" role="tab" id="tab-comps" aria-controls="panel-comps" aria-selected="true" tabindex="0">Comparable sales</button>
+        <button class="tab" role="tab" id="tab-freshness" aria-controls="panel-freshness" aria-selected="false" tabindex="-1">Data freshness</button>
+        <button class="tab" role="tab" id="tab-model" aria-controls="panel-model" aria-selected="false" tabindex="-1">What the model estimates</button>
+        <button class="tab" role="tab" id="tab-verify" aria-controls="panel-verify" aria-selected="false" tabindex="-1">What a valuer verifies</button>
+        <button class="tab" role="tab" id="tab-confidence" aria-controls="panel-confidence" aria-selected="false" tabindex="-1">Confidence labels</button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-comps" aria-labelledby="tab-comps" tabindex="0">
+        <div class="split">
+          <div>
+            <span class="eyebrow">01 Comparable sales</span>
+            <h2>A sale is evidence. An asking price is an opinion.</h2>
+            <p style="margin-top:1rem;">For each asset, the first step is a comparable set: transactions that are close in specification, condition, location and date. Each row is normalised for currency, sale date, auction premium and specification differences before it is used.</p>
+            <p>Rows are then grouped by strength. A registered auction result for the same specification is strong. A dealer asking price is weak, and it is kept in the table only so the gap between asking and achieved prices is visible.</p>
+            <div class="callout" style="margin-top:1.5rem;">
+              <span class="callout-title">What gets excluded</span>
+              Unsold lots, private sales without a verifiable price, and listings that are still live. They are recorded, but they cannot support a valuation on their own.
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption>Simulated comparable set, car case</caption>
+              <thead>
+                <tr><th scope="col">Comparable</th><th scope="col">Date</th><th scope="col">Basis</th><th scope="col">Confidence</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Same model, 18,400 km, no recorded accident history</td><td>Sep 2026</td><td>Registered auction result</td><td><span class="badge badge--high">High</span></td></tr>
+                <tr><td>Same model, higher mileage, older restoration</td><td>May 2026</td><td>Registered auction result</td><td><span class="badge badge--medium">Medium</span></td></tr>
+                <tr><td>Similar model, different specification, unsold at auction</td><td>Aug 2026</td><td>Unsold lot, reserve not met</td><td><span class="badge badge--low">Low</span></td></tr>
+                <tr><td>Similar model, still advertised by a dealer</td><td>Nov 2026</td><td>Asking price</td><td><span class="badge badge--low">Low</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-freshness" aria-labelledby="tab-freshness" tabindex="0" hidden>
+        <div class="split">
+          <div>
+            <span class="eyebrow">02 Data freshness</span>
+            <h2>Old evidence is discounted, not deleted.</h2>
+            <p style="margin-top:1rem;">A sale from three years ago still says something about a model, but less than a sale from last quarter. Each comparable carries a date, and the model applies a freshness discount as it ages.</p>
+            <p>The threshold is 90 days for full weight in the current build. Beyond that, the comp is kept in the table with a visible age and a reduced influence on the range. Anything older than 24 months is treated as background, not as a pricing input.</p>
+          </div>
+          <div>
+            <div class="stat-row" style="margin-top:0;">
+              <div class="stat">
+                <span class="stat-num">90 days</span>
+                <span class="stat-label">Full weight threshold</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">24 months</span>
+                <span class="stat-label">Moved to background evidence</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">Dated</span>
+                <span class="stat-label">Every row carries its sale date</span>
+              </div>
+            </div>
+            <div class="card" style="margin-top:1.5rem;">
+              <h3>Why it matters</h3>
+              <p style="margin-top:0.6rem;">A collector car market can move in a season. A guest rate can move with the season. Using undated evidence quietly turns an old price into a current claim, which is the most common way a valuation overstates itself.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-model" aria-labelledby="tab-model" tabindex="0" hidden>
+        <span class="eyebrow">03 Model estimates</span>
+        <h2>What the model does, and does not, know.</h2>
+        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">The model turns a comparable range into a price range, then applies costs and scenarios. It is a calculator with stated inputs, not a prediction engine.</p>
+
+        <div class="grid grid--2" style="margin-top:1.75rem;">
+          <div class="card">
+            <h3>The model estimates</h3>
+            <ul class="check-list" style="margin-top:1rem;">
+              <li>A price range from normalised comparable sales.</li>
+              <li>The cost of acquisition, holding and exit, line by line.</li>
+              <li>Net break-even exit and a range of exit outcomes.</li>
+              <li>The effect of a longer hold, higher costs or a lower sale.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>The model cannot know</h3>
+            <ul class="cross-list" style="margin-top:1rem;">
+              <li>Whether a specific car has hidden body or mechanical faults.</li>
+              <li>Whether a seller will accept the underwritten price.</li>
+              <li>What a buyer will pay on a future date.</li>
+              <li>Whether a building will raise service charges or change rules.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top:1.75rem;">
+          <span class="callout-title">Read the range, not the point</span>
+          Every output is a range or a scenario. A single number here is a default input, not a forecast.
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-verify" aria-labelledby="tab-verify" tabindex="0" hidden>
+        <span class="eyebrow">04 Independent verification</span>
+        <h2>What a person has to confirm in the metal.</h2>
+        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">Documents and comparables can be checked remotely. Condition cannot. Before any offer, an independent specialist inspects the asset, and their findings are costed into the case.</p>
+
+        <div class="table-wrap" style="margin-top:1.75rem;">
+          <table>
+            <caption>Verification split, simulated format</caption>
+            <thead>
+              <tr><th scope="col">Item</th><th scope="col">Model or desk check</th><th scope="col">Independent verification</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Identity and title</td><td>Registry and document review</td><td>Legal title search and document originals</td></tr>
+              <tr><td>Condition</td><td>Seller description, photographs</td><td>Physical inspection by a marque specialist or building surveyor</td></tr>
+              <tr><td>Provenance</td><td>Service records, prior sale history</td><td>Document authentication and chassis or unit checks</td></tr>
+              <tr><td>Value</td><td>Comparable range and freshness weighting</td><td>Independent written appraisal</td></tr>
+              <tr><td>Cost to hold</td><td>Indicative quotes and reserves</td><td>Signed storage, insurance and management quotes</td></tr>
+              <tr><td>Income</td><td>Booking history and occupancy data</td><td>Booking records and event permissions</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">A model result is not a valuation. An appraisal is an opinion. Neither replaces a legal title check.</p>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-confidence" aria-labelledby="tab-confidence" tabindex="0" hidden>
+        <span class="eyebrow">05 Confidence labels</span>
+        <h2>Three labels, one meaning each.</h2>
+        <p class="lede" style="margin-top:0.75rem;max-width:70ch;">Every assumption in the asset cases carries one of these labels. The label describes the input, not the investment outcome.</p>
+
+        <div class="grid grid--3" style="margin-top:1.75rem;">
+          <article class="card">
+            <span class="badge badge--high">High</span>
+            <h3 style="margin-top:0.9rem;">Observable</h3>
+            <p>A published price, a signed quote, a registry record or a contract. If the source is public, the date and link are recorded.</p>
+          </article>
+          <article class="card">
+            <span class="badge badge--medium">Medium</span>
+            <h3 style="margin-top:0.9rem;">Estimated</h3>
+            <p>A reasonable estimate from nearby evidence, with a stated range. It would be replaced by a quote or an inspection before an offer.</p>
+          </article>
+          <article class="card">
+            <span class="badge badge--low">Low</span>
+            <h3 style="margin-top:0.9rem;">Judgement</h3>
+            <p>A view on timing, exit or operator behaviour that cannot be verified in advance. It is shown so the reader can discount it.</p>
+          </article>
+        </div>
+
+        <div class="divider-label">What would make a case fail</div>
+        <ol class="rule-list">
+          <li><span class="n">01</span><div><strong>Thin or stale comparables</strong>Fewer than three usable sales in the last 24 months, or a range so wide that any price is defensible.</div></li>
+          <li><span class="n">02</span><div><strong>Unverifiable provenance</strong>Missing title history, a chassis discrepancy or records that cannot be authenticated.</div></li>
+          <li><span class="n">03</span><div><strong>No credible exit</strong>No named sale route, no recent comparable exit, or a break-even price above every observed sale.</div></li>
+          <li><span class="n">04</span><div><strong>Costs that cannot be quoted</strong>Storage, insurance, service charge or works that remain estimates after diligence.</div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="index.html#updates">Get project updates <span class="btn__arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="example-collector-car.html">See the method applied to a car</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark" href="index.html" aria-label="paddock25, home"><span>paddock</span><span class="mark-25">25</span></a>
+        <p>A proposed platform for fractional exposure to vetted collector cars, with income producing hospitality property in Europe as a second strategy. Currently pre launch.</p>
+      </div>
+      <div>
+        <h4>Strategies</h4>
+        <ul class="footer-links">
+          <li><a href="collector-cars.html">Collector Cars</a></li>
+          <li><a href="example-collector-car.html">Example car case</a></li>
+          <li><a href="income-property.html">Income Property</a></li>
+          <li><a href="example-income-property.html">Example property case</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="research-method.html">Research Method</a></li>
+          <li><a href="founder-contact.html">Founder and Contact</a></li>
+          <li><a href="index.html#updates">Get project updates</a></li>
+          <li><a href="founder-contact.html#briefing">Request a founder briefing</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p><strong>Not an offer.</strong> paddock25 is a proposed platform. This site is a working demonstration prepared for discussion. It is not an offer, invitation or solicitation to buy or sell any security, asset or interest, and it does not form the basis of any contract.</p>
+      <p><strong>Simulated data.</strong> All asset cases, figures, holdings and distributions shown are simulated and illustrative. They are not valuations, forecasts or records of actual performance. No asset is owned or offered, no partner or insurer is engaged, and no regulatory authorisation is claimed or implied.</p>
+      <p><strong>Jurisdictions.</strong> Italy is the working assumption for the first assets, with the first property in Monferrato, Piedmont. The issuing entity, asset locations and investor jurisdictions are unconfirmed and subject to legal and regulatory review.</p>
+      <p>Copyright <span data-current-year>2026</span> paddock25. Demonstration site. Figures illustrative.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
