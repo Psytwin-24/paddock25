@@ -36,5 +36,5 @@ dialog{padding:0;border:0;width:min(830px,calc(100% - 32px));max-height:90dvh;co
 .product-image.pistachio{background:#d6d7d2}
 .product-image.cinnamon{background:#efe0ca}
 .product-image img{object-fit:contain}
-.collector-visual img{aspect-ratio:1672/941;object-fit:contain}
+.collector-visual img{height:auto;aspect-ratio:1672/941;object-fit:contain}
 @media(max-width:600px){.product-image{aspect-ratio:.82;padding:12px}.collector-visual img{aspect-ratio:1672/941}}
