@@ -1,363 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>paddock25 | Collector cars and hospitality property in Europe</title>
-<meta name="description" content="paddock25 buys individual collector cars and small hospitality properties in Europe, then opens each deal to co-investors. Inspection, costs and exit maths before you commit.">
-<meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PADDOCK25 | Protein cereal, beautifully considered.</title>
+  <meta name="description" content="PADDOCK25 is a premium breakfast protein cereal in development for Dubai. Three flavours, and collectible editions inspired by automotive design.">
+  <meta name="theme-color" content="#f4eee2">
+  <meta property="og:title" content="PADDOCK25 | Protein cereal, beautifully considered.">
+  <meta property="og:description" content="A better morning ritual. Discover our first collection of protein cereal concepts.">
+  <meta property="og:image" content="https://paddock25.com/assets/collection.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="cereal.css">
+  <script defer src="cereal.js"></script>
 </head>
-<body data-page="home">
-<a class="skip-link" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="wordmark" href="index.html" aria-label="paddock25, home">
-      <span>paddock</span><span class="mark-25">25</span>
-    </a>
-    <nav class="nav" id="primary-nav" aria-label="Primary">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="collector-cars.html">Collector Cars</a>
-      <a href="income-property.html">Income Property</a>
-      <a href="research-method.html">Research Method</a>
-      <a href="founder-contact.html">Founder and Contact</a>
-      <a class="btn btn--primary btn--small nav-cta" href="#updates">Get updates</a>
-    </nav>
-    <div class="header-cta">
-      <a class="btn btn--primary btn--small" href="#updates">Get updates</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
-        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span>Menu</span>
-      </button>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="announcement">Coming first to Dubai <span aria-hidden="true">·</span> Currently in development</div>
+  <header class="header">
+    <div class="header-inner shell">
+      <a class="logo" href="index.html" aria-label="PADDOCK25 home"><span>PADDOCK25</span><small>PROTEIN CEREAL</small></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu" type="button"><span></span><span></span></button>
+      <nav id="nav" class="nav" aria-label="Main navigation">
+        <a href="#flavours">Our cereal</a>
+        <a href="#nutrition">Our approach</a>
+        <a href="#editions">Collectors' editions</a>
+      </nav>
+      <a class="button header-button" href="#flavours">Discover the collection <span aria-hidden="true">↗</span></a>
     </div>
-  </div>
-</header>
-
-<main id="main">
-
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">Pre-launch</span>
-        <h1>A share in the car, <span style="white-space:nowrap">not a fund.</span></h1>
-        <p class="lede">paddock25 buys individual collector cars and small hospitality properties in Europe, then opens each deal to co-investors. You see the inspection, every cost, and what the exit has to be before you put in a euro.</p>
-        <p class="lede">One asset at a time. No fund, no blind pool.</p>
-        <div class="hero-actions">
-          <a class="btn btn--primary" href="example-collector-car.html">See the Ferrari case <span class="btn__arrow" aria-hidden="true">→</span></a>
-          <a class="btn btn--ghost" href="#updates">Get updates</a>
-        </div>
-        <p class="hero-note">First car under review: Ferrari 328 GTS. First property: a six apartment estate in Monferrato, Piedmont. Neither is owned or offered yet.</p>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Breakfast, reimagined</p>
+        <h1 id="hero-title">A better<br>morning <em>ritual.</em></h1>
+        <p class="hero-text">A thoughtfully crafted protein cereal for people who appreciate taste, design and the little details that make an ordinary morning extraordinary.</p>
+        <a class="button button-primary" href="#flavours">Explore our cereal <span aria-hidden="true">↗</span></a>
+        <p class="hero-note">An elevated breakfast. A carton worth keeping.</p>
       </div>
-      <div class="hero-art">
-        <div class="hero-card" aria-label="Example asset card, simulated figures">
-          <div class="hero-card__head">
-            <span class="hero-card__label">Case 01</span>
-            <span class="pill pill--sim">Illustrative</span>
-          </div>
-          <div class="hero-card__title">Ferrari 328 GTS<span>1988, European left hand drive, five year hold</span></div>
-          <div class="hero-card__stats">
-            <div><span>Capital at cost</span><strong>€102,000</strong></div>
-            <div><span>Break even exit</span><strong>€136,559</strong></div>
-            <div><span>Flat market</span><strong class="is-neg">−€43,300</strong></div>
-          </div>
-          <div class="hero-card__bars">
-            <div class="hero-bar"><span>Downside</span><i><b style="--w:100%"></b></i><strong>−€62,235</strong></div>
-            <div class="hero-bar flat"><span>Flat</span><i><b style="--w:70%"></b></i><strong>−€43,300</strong></div>
-            <div class="hero-bar up"><span>Upside</span><i><b style="--w:7%"></b></i><strong>−€4,017</strong></div>
-          </div>
-          <div class="hero-card__foot">
-            <span>No operating income. Costs to exit included.</span>
-            <a href="example-collector-car.html">Open the case →</a>
-          </div>
-        </div>
+      <div class="hero-visual">
+        <img src="assets/breakfast.webp" alt="Chocolate cereal rings in milk in a handmade ceramic bowl in warm morning sunlight" width="1440" height="960" fetchpriority="high">
       </div>
-    </div>
-  </section>
-
-  <div class="status-band">
-    <div class="wrap">
-      <div class="status-grid">
-        <div class="status-item">
-          <span class="status-label">Stage</span>
-          <span class="status-value">Pre-launch. Two deals in diligence.</span>
-        </div>
-        <div class="status-item">
-          <span class="status-label">First car</span>
-          <span class="status-value">Ferrari 328 GTS, Italy</span>
-        </div>
-        <div class="status-item">
-          <span class="status-label">First property</span>
-          <span class="status-value">Six apartment estate, Piedmont</span>
-        </div>
-        <div class="status-item">
-          <span class="status-label">Target portfolio</span>
-          <span class="status-value">3 to 4 cars, 3 to 4 properties</span>
-        </div>
+    </section>
+    <section class="values" aria-label="Our product development priorities">
+      <div class="shell values-inner">
+        <div><span class="value-icon" aria-hidden="true">✳</span><p><strong>Protein-led</strong><small>16 g per 50 g serving target*</small></p></div>
+        <div><span class="value-icon" aria-hidden="true">◉</span><p><strong>Taste comes first</strong><small>Developed for a satisfying crunch</small></p></div>
+        <div><span class="value-icon" aria-hidden="true">◇</span><p><strong>Collectible by design</strong><small>Numbered artwork editions planned</small></p></div>
       </div>
-    </div>
-  </div>
-
-  <section class="section" id="what">
-    <div class="wrap">
+    </section>
+    <section id="flavours" class="section shell">
       <div class="section-head">
-        <div>
-          <h2>Two assets. One rule: it has to be priced.</h2>
-        </div>
-        <div class="section-head-copy">
-          <p class="lede">We only buy what has a public record. Auction results for cars. Registered sales and signed leases for property. If the evidence is thin, we pass, even when the car is beautiful.</p>
-        </div>
+        <div><p class="eyebrow"><span></span> The collection</p><h2>Find your <em>morning.</em></h2></div>
+        <p>Three distinct flavour concepts. One approach to breakfast: uncompromising on taste, thoughtful about protein.</p>
       </div>
-
-      <div class="grid grid--3">
-        <article class="card">
-          <h3>Cars</h3>
-          <p>European sports cars from the 1980s and 1990s. Original specification, documented history, and enough auction results to price them. No projects, no one-offs, no cars bought on a story.</p>
+      <div class="flavours">
+        <article class="product">
+          <button class="product-image cocoa" type="button" data-product="cocoa" aria-label="View Dark Cocoa cereal concept"><img src="assets/cocoa.webp" alt="Dark Cocoa carton concept with red vintage racing car artwork" width="523" height="776" loading="lazy"><span class="product-tag">FIRST RELEASE PLANNED</span><span class="view-product" aria-hidden="true">↗</span></button>
+          <div class="product-details"><div><p class="product-kicker">Edition 01 · In development</p><h3>Dark Cocoa</h3></div><button type="button" class="text-button" data-product="cocoa" aria-label="Details for Dark Cocoa">Details <span aria-hidden="true">↗</span></button></div>
+          <p class="flavour-description">Deep cocoa, a delicate sweetness and the crunch you look forward to.</p>
         </article>
-        <article class="card">
-          <h3>Hospitality</h3>
-          <p>Small estates and guesthouses in Italy and nearby. Six to twelve keys, real booking history, and room to improve the operation. No new builds, no branded residences.</p>
+        <article class="product">
+          <button class="product-image pistachio" type="button" data-product="pistachio" aria-label="View Pistachio and Sea Salt cereal concept"><img src="assets/pistachio.webp" alt="Pistachio and Sea Salt carton concept with silver racing car artwork" width="525" height="710" loading="lazy"><span class="view-product" aria-hidden="true">↗</span></button>
+          <div class="product-details"><div><p class="product-kicker">Edition 02 · Future concept</p><h3>Pistachio &amp; Sea Salt</h3></div><button type="button" class="text-button" data-product="pistachio" aria-label="Details for Pistachio and Sea Salt">Details <span aria-hidden="true">↗</span></button></div>
+          <p class="flavour-description">Toasted pistachio notes, rounded out with a delicate touch of sea salt.</p>
         </article>
-        <article class="card">
-          <h3>The structure</h3>
-          <p>Every deal is its own company. Investors own units in that company, not in paddock25. We co-invest in each one, so we lose money when you do.</p>
+        <article class="product">
+          <button class="product-image cinnamon" type="button" data-product="cinnamon" aria-label="View Cinnamon Crunch cereal concept"><img src="assets/cinnamon.webp" alt="Cinnamon Crunch carton concept with orange sports car artwork" width="545" height="659" loading="lazy"><span class="view-product" aria-hidden="true">↗</span></button>
+          <div class="product-details"><div><p class="product-kicker">Edition 03 · Future concept</p><h3>Cinnamon Crunch</h3></div><button type="button" class="text-button" data-product="cinnamon" aria-label="Details for Cinnamon Crunch">Details <span aria-hidden="true">↗</span></button></div>
+          <p class="flavour-description">Warm cinnamon, vanilla notes and a familiar, comforting finish.</p>
         </article>
       </div>
+      <p class="fine-print">Concept packaging shown. Flavours and vehicle artwork are subject to product testing, approvals and rights clearance.</p>
+    </section>
+    <section class="approach" id="nutrition">
+      <div class="shell approach-grid">
+        <div class="approach-copy">
+          <p class="eyebrow"><span></span> Made for the morning</p>
+          <h2>Good taste.<br><em>More purpose.</em></h2>
+          <p>Breakfast should feel like something to look forward to. Our recipes are being developed around a blend of rice and oats, soy and pea protein, and carefully considered flavour profiles.</p>
+          <p>We're working toward the right balance of protein, crunch in milk and flavour, without losing the simple joy of a bowl of cereal.</p>
+        </div>
+        <div class="specs">
+          <div class="spec"><span class="spec-number">16 g<span>*</span></span><div><strong>Protein target</strong><small>Per 50 g dry serving</small></div></div>
+          <div class="spec"><span class="spec-number">250 g</span><div><strong>Proposed pack size</strong><small>Five 50 g servings</small></div></div>
+          <div class="spec-note">*Development target, not a verified nutrition claim. Final nutrition, ingredients, allergens and serving information will follow laboratory testing and label approval. Contains soy and oats in the proposed recipes; pistachio also contains tree nuts.</div>
+        </div>
+      </div>
+    </section>
+    <section class="section shell collector" id="editions">
+      <div class="collector-visual">
+        <img src="assets/collection.webp" alt="Three premium paperboard cereal carton concepts with illustrated classic cars and a bowl of cereal" width="1672" height="941" loading="lazy">
+      </div>
+      <div class="collector-copy">
+        <p class="eyebrow"><span></span> The collectors' series</p>
+        <h2>Enjoy what's inside.<br><em>Keep what's outside.</em></h2>
+        <p>Sometimes a beautiful object deserves a permanent place in your home. Our planned limited-edition cartons celebrate the timeless lines and craftsmanship of classic cars, with artwork designed to be kept long after breakfast.</p>
+        <div class="collector-sub"><strong>Planned first edition</strong><span>2,500 individually numbered cartons</span></div>
+        <a class="text-button" href="#flavours">Explore the edition concepts <span aria-hidden="true">↗</span></a>
+        <p class="fine-print">Proposed artwork only. No relationship, endorsement or licence from any vehicle manufacturer is implied. Final editions are subject to rights clearance.</p>
+      </div>
+    </section>
+    <section class="launch" id="launch">
+      <div class="shell launch-inner">
+        <div><p class="eyebrow light"><span></span> Dubai first</p><h2>Make mornings <em>worth waking up for.</em></h2></div>
+        <div><p>Our first cereal is still in development. Explore the collection and save the flavour you'd like to try first.</p><a class="button button-light" href="#flavours">Choose your first flavour <span aria-hidden="true">↗</span></a><p class="launch-note">Not yet available to order. Flavour preferences are saved only on this device.</p></div>
+      </div>
+    </section>
+    <section class="section shell faq" id="faq">
+      <div><p class="eyebrow"><span></span> A few details</p><h2>Good to know.</h2></div>
+      <div class="faq-list">
+        <details><summary>When will PADDOCK25 be available?<span aria-hidden="true"></span></summary><p>We're developing our first cereal for a Dubai-first launch. We will announce availability once product trials, food safety, label approval and packaging are complete. No orders or payments are being taken yet.</p></details>
+        <details><summary>What is the planned protein content?<span aria-hidden="true"></span></summary><p>We are targeting 16 g of protein per 50 g dry serving. This is a formulation target; the final nutrition panel will be based on testing of the finished product.</p></details>
+        <details><summary>What makes the cartons collectible?<span aria-hidden="true"></span></summary><p>The proposed collectors' series features limited numbered artwork inspired by classic automotive design. The shown concepts are not licensed products; published editions depend on rights clearance and approved artwork.</p></details>
+        <details><summary>Which allergens are in the proposed recipes?<span aria-hidden="true"></span></summary><p>The developing cereal base includes soy and oats; the Pistachio &amp; Sea Salt concept includes tree nuts. Final allergen information, including cross-contact, will be confirmed before sale.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="logo" href="index.html" aria-label="PADDOCK25 home"><span>PADDOCK25</span><small>PROTEIN CEREAL</small></a>
+      <nav aria-label="Footer navigation"><a href="#flavours">Cereal</a><a href="#nutrition">Our approach</a><a href="#editions">Collectors' editions</a><a href="#faq">FAQ</a></nav>
+      <p>© <span id="year">2026</span> PADDOCK25. Product concepts in development.</p>
     </div>
-  </section>
-
-  <section class="section section--tight">
-    <div class="wrap">
-      <div class="grid grid--2">
-        <a class="strategy-card" href="collector-cars.html">
-          <div class="strategy-card__art">
-            <span class="art-kicker">Car case</span>
-            <span class="art-title">328 GTS</span>
-            <span class="art-meta">€102,000 all in. Break even exit €136,559.</span>
-          </div>
-          <div class="strategy-card__body">
-            <span class="badge badge--draft">First deal</span>
-            <h3>Collector Cars</h3>
-            <p>A Ferrari 328 GTS, bought at auction, shipped and held for five years. The case shows the purchase, the carrying costs and three exits. In a flat market it loses money, and the page says so.</p>
-            <div class="strategy-card__meta">
-              <span>Worked example</span>
-              <span>Read the case <span aria-hidden="true">→</span></span>
-            </div>
-          </div>
-        </a>
-
-        <a class="strategy-card" href="income-property.html">
-          <div class="strategy-card__art">
-            <span class="art-kicker">Property case</span>
-            <span class="art-title">Penango</span>
-            <span class="art-meta">€950,000 venue capital. Base case shows a loss.</span>
-          </div>
-          <div class="strategy-card__body">
-            <span class="badge badge--draft">Second deal</span>
-            <h3>Income Property</h3>
-            <p>A six apartment estate in Monferrato, with weddings added to room bookings. Debt, seasonality and a five year exit are all in the model. At the asking price, the base case loses equity, and we say that too.</p>
-            <div class="strategy-card__meta">
-              <span>Worked example</span>
-              <span>Read the case <span aria-hidden="true">→</span></span>
-            </div>
-          </div>
-        </a>
-      </div>
+  </footer>
+  <dialog id="product-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close product details">×</button>
+    <div class="dialog-grid">
+      <img id="dialog-image" src="assets/cocoa.webp" alt="" width="523" height="776">
+      <div class="dialog-copy"><p class="eyebrow" id="dialog-kicker"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-info"><span>250 g proposed carton</span><span>16 g protein / 50 g serving target*</span></div><p class="dialog-allergens" id="dialog-allergens"></p><button type="button" class="button button-primary" id="save-flavour">Save my favourite <span aria-hidden="true">♡</span></button><p role="status" id="preference-status" class="fine-print">Saves your choice on this device only. No order or signup.</p><p class="fine-print">*Nutrition target is unverified. Illustration is a packaging concept.</p></div>
     </div>
-  </section>
-
-  <section class="section section--paper" id="evidence">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <h2>What you see before you commit.</h2>
-        </div>
-        <div class="section-head-copy">
-          <p class="lede">Most platforms show a headline yield. We show the working: which sales we used, how old they are, what the model assumes, and what a specialist still has to check in person.</p>
-        </div>
-      </div>
-
-      <div class="table-wrap">
-        <table>
-          <caption>How a car comparable set is presented. Illustrative rows.</caption>
-          <thead>
-            <tr>
-              <th scope="col">Comparable sale</th>
-              <th scope="col">Date</th>
-              <th scope="col">Basis</th>
-              <th scope="col">Confidence</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Same model, 18,400 km, no recorded accident history</td>
-              <td>Sep 2026</td>
-              <td>Registered auction result</td>
-              <td><span class="badge badge--high">High</span></td>
-            </tr>
-            <tr>
-              <td>Same model, higher mileage, older restoration</td>
-              <td>May 2026</td>
-              <td>Registered auction result</td>
-              <td><span class="badge badge--medium">Medium</span></td>
-            </tr>
-            <tr>
-              <td>Similar model, specification differs, still advertised</td>
-              <td>Nov 2026</td>
-              <td>Dealer asking price</td>
-              <td><span class="badge badge--low">Low</span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="table-note">Asking prices are opinions. A single auction result is not a market. Both get marked down.</p>
-
-      <div class="stat-row" style="margin-bottom:0;">
-        <div class="stat">
-          <span class="stat-num">90 days</span>
-          <span class="stat-label">Before a sale is treated as stale and discounted</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">3 tiers</span>
-          <span class="stat-label">High, medium and low confidence on every input</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">2 checks</span>
-          <span class="stat-label">Independent inspection and valuation before an offer</span>
-        </div>
-      </div>
-
-      <p style="margin-top:1.75rem;"><a href="research-method.html">How the research works <span aria-hidden="true">→</span></a></p>
-    </div>
-  </section>
-
-  <section class="section" id="how">
-    <div class="wrap">
-      <div class="split">
-        <div>
-          <h2>How a deal is put together.</h2>
-          <p class="lede" style="margin-top:1rem;">Each asset sits in its own company. You buy units in that company. paddock25 manages the deal and holds a stake alongside you. When the asset is sold, costs come off the top and the rest is distributed.</p>
-          <div class="callout" style="margin-top:1.5rem;">
-            <span class="callout-title">Still open</span>
-            The issuing jurisdiction, investor eligibility and the exact rights attached to each unit are under review with counsel. Nothing here is a structure that exists today.
-          </div>
-        </div>
-
-        <ol class="rule-list">
-          <li><strong>Find and inspect.</strong> We source against a written brief, check the history, and send an independent specialist. A car that fails inspection is not discounted. It is dropped.</li>
-          <li><strong>Price the whole hold.</strong> Purchase, fees, shipping, storage, insurance, maintenance and the sale. The break even exit is calculated before an offer goes in.</li>
-          <li><strong>Publish the file.</strong> Comparables, assumptions, costs and three exit scenarios. If the downside is a loss, the file says loss.</li>
-          <li><strong>Buy and manage.</strong> One asset, one company, one set of documents. Sale proceeds are distributed after costs and fees.</li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--tight" id="founder">
-    <div class="wrap">
-      <div class="split">
-        <div>
-          <h2>Who is behind it.</h2>
-        </div>
-        <div>
-          <p class="lede">paddock25 is built by Safwan Khalid. He has spent ten years in growth marketing and analytics, and rather too much of his spare time reading auction results and classifieds.</p>
-          <p>The plan is deliberately small: prove the underwriting on one car and one property, then raise for the next. No platform, no app and no fund until the first deals close.</p>
-          <p><a href="founder-contact.html">More about the founder and how to get in touch <span aria-hidden="true">→</span></a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="updates">
-    <div class="wrap">
-      <div class="split">
-        <div>
-          <h2>Follow the first two deals.</h2>
-          <p class="lede" style="margin-top:1rem;">Leave your email and the part you care about. We will write when a deal file is ready to read, not before.</p>
-          <p style="margin-top:1.25rem;">For a conversation about the company, the structure or a specific asset, request a founder briefing.</p>
-          <div class="hero-actions" style="margin-top:0.5rem;">
-            <a class="btn btn--ghost" href="founder-contact.html#briefing">Request a founder briefing</a>
-          </div>
-        </div>
-
-        <form class="signup-form" id="updates-form" data-intent="Project updates" data-submit-label="Request updates" novalidate>
-          <h3 style="margin-bottom:0.4rem;">Get updates</h3>
-          <p class="note" style="margin-bottom:1.4rem;">Two fields and a topic. No account is created.</p>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
-              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required aria-required="true" aria-describedby="err-name">
-              <p class="field-error" id="err-name"></p>
-            </div>
-            <div class="field">
-              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
-              <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required aria-required="true" aria-describedby="err-email hint-email">
-              <p class="field-error" id="err-email"></p>
-            </div>
-          </div>
-          <p class="field-hint" id="hint-email" style="margin-top:-0.55rem;margin-bottom:1rem;">Used to reply about this project only. Not a newsletter.</p>
-
-          <div class="field">
-            <label for="interest">What interests you <span class="req" aria-hidden="true">*</span></label>
-            <select id="interest" name="interest" required aria-required="true" aria-describedby="err-interest">
-              <option value="">Choose one</option>
-              <option value="Collector cars">Collector cars</option>
-              <option value="Income property">Hospitality property</option>
-              <option value="Both strategies">Both</option>
-              <option value="Platform, data and research">The research and the numbers</option>
-              <option value="Company and partnerships">The company</option>
-            </select>
-            <p class="field-error" id="err-interest"></p>
-          </div>
-
-          <div class="form-foot">
-            <button class="btn btn--primary" type="submit">Request updates</button>
-            <p class="note">Saved in this browser until email delivery is connected.</p>
-          </div>
-          <div class="form-status" aria-live="polite"></div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="wordmark" href="index.html" aria-label="paddock25, home"><span>paddock</span><span class="mark-25">25</span></a>
-        <p>Individual collector cars and small hospitality properties in Europe, opened to co-investors one deal at a time. Pre-launch.</p>
-      </div>
-      <div>
-        <h4>Deals</h4>
-        <ul class="footer-links">
-          <li><a href="collector-cars.html">Collector Cars</a></li>
-          <li><a href="example-collector-car.html">Ferrari 328 GTS</a></li>
-          <li><a href="income-property.html">Income Property</a></li>
-          <li><a href="example-income-property.html">Penango estate</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <ul class="footer-links">
-          <li><a href="research-method.html">Research Method</a></li>
-          <li><a href="founder-contact.html">Founder and Contact</a></li>
-          <li><a href="index.html#updates">Get updates</a></li>
-          <li><a href="founder-contact.html#briefing">Request a briefing</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <p><strong>Not an offer.</strong> paddock25 is pre-launch. Nothing on this site is an offer, solicitation or recommendation to buy any security or asset, and nothing here forms a contract.</p>
-      <p><strong>Illustrative figures.</strong> The asset cases, costs, returns and exits shown are worked examples built from public data. They are not valuations or forecasts. No asset is owned or offered, and no regulatory authorisation is claimed.</p>
-      <p><strong>Jurisdictions.</strong> The first assets are expected in Italy. The issuing entity, investor eligibility and asset holding arrangements are unconfirmed and under legal review.</p>
-      <p>Copyright <span data-current-year>2026</span> paddock25.</p>
-    </div>
-  </div>
-</footer>
-
-<script src="site.js"></script>
+  </dialog>
 </body>
 </html>
